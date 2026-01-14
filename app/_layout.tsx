@@ -25,7 +25,7 @@ export default function RootLayout() {
     ...FontAwesome.font,
   });
 
-  // Expo Router uses Error Boundaries to catch errors in the navigation tree.
+  // Expo Router uses Error Boundaries to catch errors in the navigation tree..
   useEffect(() => {
     if (error) throw error;
   }, [error]);
